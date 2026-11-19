@@ -86,4 +86,4 @@ El algoritmo Wave Front con penalización permite al taxi alcanzar distintos des
 
 ## Video del Funcionamiento
 
-(Añadir aquí el enlace al vídeo)
+[Video del Funcionamiento](https://youtu.be/AbS0bID7kT8)
