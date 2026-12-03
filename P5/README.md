@@ -50,11 +50,15 @@ Escaneos tomados con el robot casi parado son prácticamente iguales, y sumarlos
 
 ### Exploración
 
-La exploración es reactiva y no usa el mapa: el robot avanza recto y, si el láser ve un obstáculo a menos de 0,7 m, para y gira hacia el lado contrario.
+La exploración es reactiva y no usa el mapa: el robot avanza recto y, si el láser ve un obstáculo a menos de 0,8 m en su cono frontal (±30°), para y gira hacia el lado contrario.
 
 ### Prueba con odometría ruidosa
 
-Al usar las otras dos odometrías, con más ruido, las medidas se colocan en sitios incorrectos y el mapa se deteriora, lo que muestra lo sensible que es su calidad a la precisión de la localización.
+Al comparar el mapeo con los tres niveles de ruido en la odometría se observa cómo la acumulación de error degrada la consistencia geométrica:
+
+* **Bajo ruido (`getOdom`):** El robot mantiene una trayectoria coherente y las paredes se dibujan rectas, alineadas y con contornos bien definidos tanto en muros exteriores como en estanterías.
+* **Ruido medio (`getOdom2`):** Aparece una leve deriva angular en los giros, generando paredes ligeramente inclinadas, doble trazado ("rebabas") y pérdida de nitidez en los obstáculos internos, aunque el mapa sigue siendo reconocible.
+* **Alto ruido (`getOdom3`):** La deriva acumulada descoloca por completo las medidas; las paredes se superponen en distintos ángulos, los pasillos se duplican y el mapa colapsa perdiendo la estructura real de la nave.
 
 ## Problemas Encontrados
 
@@ -66,4 +70,8 @@ El modelo sensorial probabilístico, la regla de Bayes con saturación y una exp
 
 ## Video del Funcionamiento
 
-[Video del Funcionamiento](PEGAR_AQUI_EL_ENLACE)
+[Video del Funcionamiento sin ruido](https://youtu.be/zObKSjPbz4k)
+
+[Video del Funcionamiento con ruido medio](https://youtu.be/3VEUd_ugYeg)
+
+[Video del Funcionamiento con ruido alto](https://youtu.be/Vb_HOkT_l-0)
