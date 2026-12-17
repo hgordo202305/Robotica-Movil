@@ -65,4 +65,5 @@ Con este filtro de partículas el robot consigue ubicarse en la casa usando solo
 
 ## Vídeo de la solución
 
-[Video del funcionamiento](https://youtu.be/0Ad0EC623Q4)
+[Video del funcionamiento 1](https://youtu.be/0Ad0EC623Q4)
+[Video del funcionamiento 2 - "Secuestro y localizacion"](https://youtu.be/7QLhYd_WhGM)
